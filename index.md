@@ -81,6 +81,12 @@ hide_tagline: false
       <p>The rapid expansion of digital services in telecommunications has introduced new vulnerabilities, particularly in promotional discount ecosystems where fraud actors exploit...</p>
       <a href="https://www.meetup.com/malta-microsoft-ai-user-group/events/315788869/" target="_blank" rel="noopener">View event</a>
     </article>
+    <article class="event-card" data-event-date="2027-02-11">
+      <p class="event-kicker">Feb 11</p>
+      <h3>Microsoft Ignite //localhost:Luqa</h3>
+      <p>Join us for Microsoft Ignite //localhost: Luqa, a free, in-person community event bringing the latest innovations, technical insights, and hands-on learning from Microsoft Ignite to your city.</p>
+      <a href="https://www.meetup.com/malta-microsoft-ai-user-group/events/317788105/" target="_blank" rel="noopener">View event</a>
+    </article>
     </div>
     <button class="carousel-control carousel-control-next" type="button" aria-label="Scroll upcoming events right" data-carousel-next>&rsaquo;</button>
   </div>
